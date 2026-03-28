@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Betel Church — Relatório Instagram Março 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #1A0B3A;
+  --navy-mid: #2d1a5e;
+  --purple: #7B2FBE;
+  --purple-light: #F0E8FF;
+  --purple-mid: #C4A3F0;
+  --gold: #C9A84C;
+  --gold-light: #F7EED9;
+  --white: #ffffff;
+  --cream: #F8F7FC;
+  --text: #2C2A2C;
+  --muted: #7A747A;
+  --line: #E2DCE8;
+  --green: #2D6E2D;
+  --green-light: #EAF5EA;
+  --red: #962020;
+  --red-light: #FDECEC;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ── HEADER ── */
+header {
+  background: var(--navy);
+  padding: 64px 32px 56px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: -80px; left: 50%;
+  transform: translateX(-50%);
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(123,47,190,0.28) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.header-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--purple-mid);
+  background: rgba(123,47,190,0.18);
+  border: 1px solid rgba(123,47,190,0.35);
+  padding: 6px 18px;
+  border-radius: 100px;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px, 6vw, 52px);
+  color: var(--white);
+  font-weight: 400;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+header h1 em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.header-sub {
+  font-size: 14px;
+  color: rgba(255,255,255,0.45);
+  font-weight: 300;
+  letter-spacing: 0.3px;
+  margin-top: 6px;
+}
+
+.header-meta {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.meta-item { text-align: center; }
+
+.meta-item .meta-val {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--purple-mid);
+}
+
+.meta-item .meta-label {
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 2px;
+}
+
+/* ── STICKY NAV ── */
+.nav-bar {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  padding: 0 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+}
+
+.nav-bar a {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 14px 18px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-bar a:hover { color: var(--purple); border-bottom-color: var(--purple); }
+.nav-bar a.active { color: var(--navy); border-bottom-color: var(--gold); }
+
+/* ── LAYOUT ── */
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 52px 24px 80px;
+}
+
+/* ── SECTION ── */
+.section {
+  margin-bottom: 60px;
+  opacity: 0;
+  transform: translateY(18px);
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.section:nth-child(1) { animation-delay: 0.05s; }
+.section:nth-child(2) { animation-delay: 0.15s; }
+.section:nth-child(3) { animation-delay: 0.25s; }
+.section:nth-child(4) { animation-delay: 0.35s; }
+.section:nth-child(5) { animation-delay: 0.45s; }
+.section:nth-child(6) { animation-delay: 0.55s; }
+
+@keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-tag {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--purple);
+  background: var(--purple-light);
+  padding: 4px 12px;
+  border-radius: 100px;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--navy);
+  flex: 1;
+}
+
+/* ── KPI GRID ── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.kpi-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 18px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+}
+
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--purple), var(--navy));
+}
+
+.kpi-card.highlight::before {
+  background: linear-gradient(90deg, var(--gold), #e8c96a);
+}
+
+.kpi-label {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.kpi-value {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 38px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.kpi-compare {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+
+.badge-green { background: var(--green-light); color: var(--green); }
+.badge-red   { background: var(--red-light); color: var(--red); }
+.badge-neutral { background: var(--cream); color: var(--muted); border: 1px solid var(--line); }
+.badge-gold { background: var(--gold-light); color: #8a6a1a; }
+
+/* ── COMPARISON TABLE ── */
+.table-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+table { width: 100%; border-collapse: collapse; }
+
+table thead tr { background: var(--navy); }
+
+table thead th {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  padding: 14px 18px;
+  text-align: left;
+}
+
+table tbody tr {
+  border-bottom: 1px solid var(--line);
+  transition: background 0.15s;
+}
+
+table tbody tr:last-child { border-bottom: none; }
+table tbody tr:nth-child(even) { background: var(--cream); }
+table tbody tr:hover { background: var(--purple-light); }
+
+table tbody td {
+  font-size: 13px;
+  color: var(--text);
+  padding: 13px 18px;
+  vertical-align: middle;
+}
+
+table tbody td:first-child { font-weight: 500; color: var(--navy); }
+table tbody td.val { font-weight: 500; }
+
+/* ── TWO COLUMN ── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.card-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* ── BAR ROWS ── */
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.bar-label {
+  font-size: 12px;
+  color: var(--text);
+  min-width: 110px;
+  font-weight: 500;
+}
+
+.bar-track {
+  flex: 1;
+  height: 6px;
+  background: var(--line);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 100px;
+  background: linear-gradient(90deg, var(--purple), var(--purple-mid));
+}
+
+.bar-fill.navy { background: linear-gradient(90deg, var(--navy), var(--navy-mid)); }
+.bar-fill.gold { background: linear-gradient(90deg, var(--gold), #e8c96a); }
+
+.bar-pct {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy);
+  min-width: 38px;
+  text-align: right;
+}
+
+.bar-note {
+  font-size: 11px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  line-height: 1.5;
+}
+
+/* ── CONTENT BREAKDOWN ── */
+.breakdown-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.breakdown-card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-align: center;
+}
+
+.breakdown-type {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.breakdown-pct {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.breakdown-sub {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ── TOP POSTS ── */
+.post-list { display: flex; flex-direction: column; gap: 8px; }
+
+.post-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--cream);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  transition: background 0.15s;
+}
+
+.post-item:hover { background: var(--purple-light); }
+
+.post-rank {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--purple);
+  min-width: 28px;
+}
+
+.post-date {
+  font-size: 10px;
+  color: var(--muted);
+  min-width: 46px;
+}
+
+.post-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--navy);
+  flex: 1;
+}
+
+.post-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.post-views {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+.post-likes {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+/* ── INSIGHTS ── */
+.insight-list { display: flex; flex-direction: column; gap: 10px; }
+
+.insight-item {
+  padding: 18px 20px;
+  background: var(--white);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--purple);
+  transition: box-shadow 0.2s;
+}
+
+.insight-item:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+
+.insight-item.alert { border-left-color: var(--gold); }
+
+.insight-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.insight-body {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+/* ── CALLOUT BOX ── */
+.callout {
+  background: var(--navy);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-top: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.callout::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 160px; height: 160px;
+  background: radial-gradient(circle, rgba(123,47,190,0.35), transparent 70%);
+}
+
+.callout p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.8);
+  font-weight: 300;
+  position: relative;
+}
+
+.callout strong { color: var(--gold); font-weight: 600; }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--navy);
+  padding: 32px;
+  text-align: center;
+}
+
+footer p {
+  font-size: 11px;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 0.5px;
+}
+
+footer .footer-brand {
+  font-size: 13px;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* ── STAT ROW ── */
+.stat-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.stat-chip {
+  background: var(--purple-light);
+  border: 1px solid #ddd0f5;
+  border-radius: 8px;
+  padding: 8px 14px;
+  text-align: center;
+  flex: 1;
+  min-width: 80px;
+}
+
+.stat-chip .chip-val {
+  font-size: 20px;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.stat-chip .chip-label {
+  font-size: 9px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 3px;
+}
+
+.stat-chip.navy-chip {
+  background: #EEE8F5;
+  border-color: #cfc0e8;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 680px) {
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  .two-col { grid-template-columns: 1fr; }
+  .three-col { grid-template-columns: 1fr; }
+  .breakdown-grid { grid-template-columns: 1fr; }
+  .nav-bar { padding: 0 16px; }
+}
+
+@media (max-width: 440px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-eyebrow">📊 Relatório de Performance</div>
+  <h1>Betel <em>Church</em></h1>
+  <p class="header-sub">Instagram · Março 2026 · Análise Comparativa com Fevereiro</p>
+  <div class="header-meta">
+    <div class="meta-item">
+      <div class="meta-val">Mar 1 – Mar 27</div>
+      <div class="meta-label">Período</div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-val">vs Fevereiro 2026</div>
+      <div class="meta-label">Comparativo</div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-val">Woburn, MA · EUA</div>
+      <div class="meta-label">Localização</div>
+    </div>
+    <div class="meta-item">
+      <div class="meta-val">1.487 seguidores</div>
+      <div class="meta-label">Base atual</div>
+    </div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav-bar">
+  <a href="#overview" class="active">Visão Geral</a>
+  <a href="#comparison">Comparativo</a>
+  <a href="#content">Conteúdo</a>
+  <a href="#audience">Audiência</a>
+  <a href="#posts">Top Posts</a>
+  <a href="#insights">Insights</a>
+</nav>
+
+<div class="container">
+
+  <!-- ── SECTION 1: OVERVIEW ── -->
+  <div class="section" id="overview">
+    <div class="section-header">
+      <span class="section-tag">Visão Geral</span>
+      <h2 class="section-title">Resultados de Março</h2>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card highlight">
+        <div class="kpi-label">Visualizações Totais</div>
+        <div class="kpi-value">33,3K</div>
+        <div class="kpi-compare">Fevereiro: 9.862</div>
+        <span class="badge badge-gold">+238,3%</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Contas Alcançadas</div>
+        <div class="kpi-value">2.908</div>
+        <div class="kpi-compare">Fevereiro: 1.254</div>
+        <span class="badge badge-green">+131,9%</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Interações Totais</div>
+        <div class="kpi-value">648</div>
+        <div class="kpi-compare">Fevereiro: 387</div>
+        <span class="badge badge-green">+67,4%</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Visitas ao Perfil</div>
+        <div class="kpi-value">435</div>
+        <div class="kpi-compare">Fevereiro: 222</div>
+        <span class="badge badge-green">+95,9%</span>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Seguidores Totais</div>
+        <div class="kpi-value">1.487</div>
+        <div class="kpi-compare">Ganhos: +40 · Perdas: -28</div>
+        <span class="badge badge-green">+12 líquido</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Atividade no Perfil</div>
+        <div class="kpi-value">444</div>
+        <div class="kpi-compare">Fevereiro: 228</div>
+        <span class="badge badge-green">+94,7%</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Cliques no Link</div>
+        <div class="kpi-value">9</div>
+        <div class="kpi-compare">Fevereiro: 6</div>
+        <span class="badge badge-green">+50%</span>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Não-seguidores atingidos</div>
+        <div class="kpi-value">27,5%</div>
+        <div class="kpi-compare">Fevereiro: 20,6%</div>
+        <span class="badge badge-green">+6,9 p.p.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECTION 2: COMPARISON ── -->
+  <div class="section" id="comparison">
+    <div class="section-header">
+      <span class="section-tag">Comparativo</span>
+      <h2 class="section-title">Fevereiro vs Março</h2>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Métrica</th>
+            <th>Fevereiro</th>
+            <th>Março</th>
+            <th>Variação</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Visualizações totais</td>
+            <td class="val">9.862</td>
+            <td class="val">33.361</td>
+            <td><span class="badge badge-gold">+238,3%</span></td>
+          </tr>
+          <tr>
+            <td>Contas alcançadas</td>
+            <td class="val">1.254</td>
+            <td class="val">2.908</td>
+            <td><span class="badge badge-green">+131,9%</span></td>
+          </tr>
+          <tr>
+            <td>Interações totais</td>
+            <td class="val">387</td>
+            <td class="val">648</td>
+            <td><span class="badge badge-green">+67,4%</span></td>
+          </tr>
+          <tr>
+            <td>Visitas ao perfil</td>
+            <td class="val">222</td>
+            <td class="val">435</td>
+            <td><span class="badge badge-green">+95,9%</span></td>
+          </tr>
+          <tr>
+            <td>Atividade no perfil</td>
+            <td class="val">228</td>
+            <td class="val">444</td>
+            <td><span class="badge badge-green">+94,7%</span></td>
+          </tr>
+          <tr>
+            <td>Cliques no link externo</td>
+            <td class="val">6</td>
+            <td class="val">9</td>
+            <td><span class="badge badge-green">+50%</span></td>
+          </tr>
+          <tr>
+            <td>Novos seguidores (follows)</td>
+            <td class="val">47</td>
+            <td class="val">40</td>
+            <td><span class="badge badge-red">−14,9%</span></td>
+          </tr>
+          <tr>
+            <td>Unfollows</td>
+            <td class="val">15</td>
+            <td class="val">28</td>
+            <td><span class="badge badge-red">+86,7%</span></td>
+          </tr>
+          <tr>
+            <td>Crescimento líquido</td>
+            <td class="val">+32</td>
+            <td class="val">+12</td>
+            <td><span class="badge badge-red">−62,5%</span></td>
+          </tr>
+          <tr>
+            <td>Alcance não-seguidores</td>
+            <td class="val">20,6%</td>
+            <td class="val">27,5%</td>
+            <td><span class="badge badge-green">+6,9 p.p.</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── SECTION 3: CONTENT ── -->
+  <div class="section" id="content">
+    <div class="section-header">
+      <span class="section-tag">Conteúdo</span>
+      <h2 class="section-title">Performance por Formato</h2>
+    </div>
+
+    <!-- Views por formato -->
+    <div class="two-col" style="margin-bottom: 16px;">
+      <div class="card">
+        <div class="card-title">Visualizações por Formato — Março</div>
+        <div class="bar-row">
+          <span class="bar-label">Stories</span>
+          <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+          <span class="bar-pct">68,1%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Posts</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:35.8%"></div></div>
+          <span class="bar-pct">24,4%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Reels</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:11%"></div></div>
+          <span class="bar-pct">7,5%</span>
+        </div>
+        <p class="bar-note">Stories dominaram as visualizações em março — crescimento expressivo vs fevereiro (46,6%).</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Visualizações por Formato — Fevereiro</div>
+        <div class="bar-row">
+          <span class="bar-label">Posts</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:100%"></div></div>
+          <span class="bar-pct">49,1%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Stories</span>
+          <div class="bar-track"><div class="bar-fill" style="width:95%"></div></div>
+          <span class="bar-pct">46,6%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Reels</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:8.8%"></div></div>
+          <span class="bar-pct">4,3%</span>
+        </div>
+        <p class="bar-note">Em fevereiro Posts e Stories estavam equilibrados. Março inverteu essa dinâmica.</p>
+      </div>
+    </div>
+
+    <!-- Interações por formato -->
+    <div class="two-col" style="margin-bottom: 16px;">
+      <div class="card">
+        <div class="card-title">Interações por Formato — Março</div>
+        <div class="bar-row">
+          <span class="bar-label">Stories</span>
+          <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+          <span class="bar-pct">53,2%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Posts</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:63.9%"></div></div>
+          <span class="bar-pct">34,0%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Reels</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:23.9%"></div></div>
+          <span class="bar-pct">12,7%</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Interações por Formato — Fevereiro</div>
+        <div class="bar-row">
+          <span class="bar-label">Posts</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:100%"></div></div>
+          <span class="bar-pct">59,5%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Stories</span>
+          <div class="bar-track"><div class="bar-fill" style="width:50.8%"></div></div>
+          <span class="bar-pct">30,2%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Reels</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:17.5%"></div></div>
+          <span class="bar-pct">10,4%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interações detalhadas -->
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Interações em Posts — Março</div>
+        <div class="stat-row">
+          <div class="stat-chip">
+            <div class="chip-val">302</div>
+            <div class="chip-label">Curtidas</div>
+          </div>
+          <div class="stat-chip">
+            <div class="chip-val">11</div>
+            <div class="chip-label">Comentários</div>
+          </div>
+          <div class="stat-chip">
+            <div class="chip-val">1</div>
+            <div class="chip-label">Salvos</div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-chip navy-chip">
+            <div class="chip-val">36</div>
+            <div class="chip-label">Compartilhamentos</div>
+          </div>
+          <div class="stat-chip navy-chip">
+            <div class="chip-val">26</div>
+            <div class="chip-label">Reposts</div>
+          </div>
+        </div>
+        <p class="bar-note" style="margin-top: 8px; padding-top: 10px;">30 respostas em Stories em março.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Interações em Posts — Fevereiro</div>
+        <div class="stat-row">
+          <div class="stat-chip">
+            <div class="chip-val">228</div>
+            <div class="chip-label">Curtidas</div>
+          </div>
+          <div class="stat-chip">
+            <div class="chip-val">13</div>
+            <div class="chip-label">Comentários</div>
+          </div>
+          <div class="stat-chip">
+            <div class="chip-val">4</div>
+            <div class="chip-label">Salvos</div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-chip navy-chip">
+            <div class="chip-val">18</div>
+            <div class="chip-label">Compartilhamentos</div>
+          </div>
+          <div class="stat-chip navy-chip">
+            <div class="chip-val">21</div>
+            <div class="chip-label">Reposts</div>
+          </div>
+        </div>
+        <p class="bar-note" style="margin-top: 8px; padding-top: 10px;">31 respostas em Stories em fevereiro.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECTION 4: AUDIENCE ── -->
+  <div class="section" id="audience">
+    <div class="section-header">
+      <span class="section-tag">Audiência</span>
+      <h2 class="section-title">Quem Está Acompanhando</h2>
+    </div>
+
+    <div class="two-col" style="margin-bottom: 16px;">
+      <div class="card">
+        <div class="card-title">Gênero — Seguidores (Mar 1–27)</div>
+        <div class="bar-row">
+          <span class="bar-label">Homens</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:100%"></div></div>
+          <span class="bar-pct">50,3%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Mulheres</span>
+          <div class="bar-track"><div class="bar-fill" style="width:98.8%"></div></div>
+          <span class="bar-pct">49,7%</span>
+        </div>
+        <p class="bar-note">Audiência praticamente equilibrada entre homens e mulheres — estável vs fevereiro.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Faixa Etária — Seguidores (Mar 1–27)</div>
+        <div class="bar-row">
+          <span class="bar-label">35–44 anos</span>
+          <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+          <span class="bar-pct">33,5%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">25–34 anos</span>
+          <div class="bar-track"><div class="bar-fill" style="width:88%"></div></div>
+          <span class="bar-pct">29,5%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">45–54 anos</span>
+          <div class="bar-track"><div class="bar-fill" style="width:61.2%"></div></div>
+          <span class="bar-pct">20,5%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">18–24 anos</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:21.5%"></div></div>
+          <span class="bar-pct">7,2%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">55–64 anos</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:19.1%"></div></div>
+          <span class="bar-pct">6,4%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">65+ anos</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:6.3%"></div></div>
+          <span class="bar-pct">2,1%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="card">
+        <div class="card-title">Top Cidades — Seguidores</div>
+        <div class="bar-row">
+          <span class="bar-label">Poá 🇧🇷</span>
+          <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+          <span class="bar-pct">11,7%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">São Paulo 🇧🇷</span>
+          <div class="bar-track"><div class="bar-fill" style="width:60.7%"></div></div>
+          <span class="bar-pct">7,1%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Kampala 🇺🇬</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:35.9%"></div></div>
+          <span class="bar-pct">4,2%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Suzano 🇧🇷</span>
+          <div class="bar-track"><div class="bar-fill navy" style="width:27.4%"></div></div>
+          <span class="bar-pct">3,2%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Everett 🇺🇸</span>
+          <div class="bar-track"><div class="bar-fill gold" style="width:25.6%"></div></div>
+          <span class="bar-pct">3,0%</span>
+        </div>
+        <p class="bar-note">Everett é cidade vizinha de Woburn, MA — público-alvo local confirmado. As cidades brasileiras (Poá, São Paulo, Suzano) refletem a rede da comunidade brasileira imigrante nos EUA: familiares, ex-membros e conexões que voltaram ao Brasil mas mantêm o vínculo com a igreja.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Horários Mais Ativos — Domingo</div>
+        <div style="display: flex; gap: 4px; align-items: flex-end; height: 80px; margin-bottom: 10px;">
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:40%;"></div>
+            <span style="font-size:9px;color:var(--muted);">12a</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:20%;"></div>
+            <span style="font-size:9px;color:var(--muted);">3a</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:35%;"></div>
+            <span style="font-size:9px;color:var(--muted);">6a</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:60%;"></div>
+            <span style="font-size:9px;color:var(--muted);">9a</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--gold),#e8c96a); border-radius:4px; height:100%;"></div>
+            <span style="font-size:9px;color:var(--muted);">12p</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--gold),#e8c96a); border-radius:4px; height:100%;"></div>
+            <span style="font-size:9px;color:var(--muted);">3p</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:85%;"></div>
+            <span style="font-size:9px;color:var(--muted);">6p</span>
+          </div>
+          <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;">
+            <div style="width:100%; background: linear-gradient(180deg,var(--purple),var(--purple-mid)); border-radius:4px; height:80%;"></div>
+            <span style="font-size:9px;color:var(--muted);">9p</span>
+          </div>
+        </div>
+        <p class="bar-note">Pico de atividade dos seguidores entre 12h e 21h. Publicações no período do culto (manhã/tarde de domingo) têm alcance ampliado naturalmente.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECTION 5: TOP POSTS ── -->
+  <div class="section" id="posts">
+    <div class="section-header">
+      <span class="section-tag">Top Posts</span>
+      <h2 class="section-title">Melhores Conteúdos do Mês</h2>
+    </div>
+
+    <div style="margin-bottom: 20px;">
+      <div class="card-title" style="margin-bottom: 12px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--purple);">🏆 Março 2026</div>
+      <div class="post-list">
+        <div class="post-item">
+          <div class="post-rank">#1</div>
+          <div class="post-date">Mar 16</div>
+          <div class="post-title">Domingo de Missões</div>
+          <div class="post-stat">
+            <span class="post-views">1.700 views</span>
+            <span class="post-likes">73 curtidas</span>
+          </div>
+        </div>
+        <div class="post-item">
+          <div class="post-rank">#2</div>
+          <div class="post-date">Mar 24</div>
+          <div class="post-title">3 Decisões que Podem Mudar o Futuro do Seu Negócio</div>
+          <div class="post-stat">
+            <span class="post-views">854 views</span>
+          </div>
+        </div>
+        <div class="post-item">
+          <div class="post-rank">#3</div>
+          <div class="post-date">Mar 11</div>
+          <div class="post-title">Segundo post do dia (conferência)</div>
+          <div class="post-stat">
+            <span class="post-views">~ views</span>
+            <span class="post-likes">36 curtidas</span>
+          </div>
+        </div>
+        <div class="post-item">
+          <div class="post-rank">#4</div>
+          <div class="post-date">Mar 17</div>
+          <div class="post-title">Por que aprender a Bíblia é essencial para todo cristão?</div>
+          <div class="post-stat">
+            <span class="post-views">356 views</span>
+          </div>
+        </div>
+        <div class="post-item">
+          <div class="post-rank">#5</div>
+          <div class="post-date">Mar 24</div>
+          <div class="post-title">Domingo na Betel Church</div>
+          <div class="post-stat">
+            <span class="post-views">313 views</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card-title" style="margin-bottom: 12px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted);">📅 Fevereiro 2026 (referência)</div>
+      <div class="post-list">
+        <div class="post-item" style="opacity: 0.75;">
+          <div class="post-rank" style="color: var(--muted);">#1</div>
+          <div class="post-date">Fev 23</div>
+          <div class="post-title">Conferência IDEntidade</div>
+          <div class="post-stat">
+            <span class="post-views" style="color: var(--muted);">584 views</span>
+            <span class="post-likes">31 curtidas</span>
+          </div>
+        </div>
+        <div class="post-item" style="opacity: 0.75;">
+          <div class="post-rank" style="color: var(--muted);">#2</div>
+          <div class="post-date">Fev 17</div>
+          <div class="post-title">Bom dia Betel Church</div>
+          <div class="post-stat">
+            <span class="post-views" style="color: var(--muted);">577 views</span>
+            <span class="post-likes">26 curtidas</span>
+          </div>
+        </div>
+        <div class="post-item" style="opacity: 0.75;">
+          <div class="post-rank" style="color: var(--muted);">#3</div>
+          <div class="post-date">Fev 23</div>
+          <div class="post-title">Domingo na Betel Church</div>
+          <div class="post-stat">
+            <span class="post-views" style="color: var(--muted);">507 views</span>
+          </div>
+        </div>
+        <div class="post-item" style="opacity: 0.75;">
+          <div class="post-rank" style="color: var(--muted);">#4</div>
+          <div class="post-date">Fev 09</div>
+          <div class="post-title">12 Horas de Louvor / Adoração</div>
+          <div class="post-stat">
+            <span class="post-views" style="color: var(--muted);">473 views</span>
+            <span class="post-likes">39 curtidas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECTION 6: INSIGHTS ── -->
+  <div class="section" id="insights">
+    <div class="section-header">
+      <span class="section-tag">Análise Estratégica</span>
+      <h2 class="section-title">Insights & Próximos Passos</h2>
+    </div>
+
+    <div class="insight-list">
+      <div class="insight-item">
+        <div class="insight-title">🚀 Crescimento explosivo em visualizações: +238% em um mês</div>
+        <div class="insight-body">De 9.862 views em fevereiro para 33.361 em março — um salto de mais de 3x. O alcance de contas também quase dobrou (1.254 → 2.908, +131,9%). Isso indica que o conteúdo está sendo distribuído além da base existente de seguidores com muito mais eficiência.</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-title">📖 Stories se tornaram o principal motor de alcance</div>
+        <div class="insight-body">Em fevereiro, Posts e Stories estavam equilibrados (49,1% vs 46,6% das views). Em março, Stories saltaram para 68,1% das visualizações. Esse comportamento sugere que os Stories de março foram mais consistentes, estratégicos ou com maior frequência de publicação, gerando aumento expressivo de alcance.</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-title">✝️ Conteúdo de evento/culto domina o engajamento</div>
+        <div class="insight-body">O post com maior performance foi o "Domingo de Missões" (Mar 16) com 1.700 views e 73 curtidas — mais de 2x o segundo colocado. Conteúdos de eventos ao vivo, cultos e celebrações da comunidade geram o maior interesse orgânico. Priorizar esses registros é estratégico.</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-title">📤 Compartilhamentos e reposts cresceram fortemente</div>
+        <div class="insight-body">Compartilhamentos em posts: de 18 (fev) para 36 (mar), +100%. Reposts: de 21 para 26, +23,8%. Reels também cresceram: 12 compartilhamentos e 12 reposts em março vs praticamente zero em fevereiro. Isso é o sinal mais forte de crescimento orgânico — a comunidade está propagando o conteúdo.</div>
+      </div>
+      <div class="insight-item alert">
+        <div class="insight-title">⚠️ Crescimento líquido de seguidores desacelerou — atenção</div>
+        <div class="insight-body">Em fevereiro: +47 follows e apenas 15 unfollows (saldo +32). Em março: +40 follows mas 28 unfollows (saldo +12). O alcance cresceu muito, mas a conversão em seguidores novos caiu. Isso pode indicar que o conteúdo atraiu visualizações de perfis fora do nicho ou que falta um CTA claro para seguir o perfil em momentos de alto alcance.</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-title">🌍 Maioria dos seguidores está no Brasil — não no local físico da igreja</div>
+        <div class="insight-body">A Betel Church está em Woburn, MA, atendendo cidades como Everett, Boston e região — mas a maior concentração de seguidores online está em Poá (11,7%), São Paulo (7,1%) e Suzano (3,2%), no Brasil. Isso é típico de igrejas da diáspora brasileira nos EUA: os membros mantêm familiares e amigos conectados ao perfil mesmo de longe. Everett aparece com 3,0%, confirmando presença local. A oportunidade é criar conteúdo que atenda os dois públicos: fortaleça o vínculo espiritual com quem está no Brasil e converta os vizinhos locais em visitantes presenciais.</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-title">👥 Público concentrado na faixa 25–44 anos (63%)</div>
+        <div class="insight-body">35–44 anos lidera com 33,5%, seguido de 25–34 com 29,5%. Esse público está em fase ativa de família e vida profissional — engaja bem com conteúdo de propósito, comunidade e transformação. Conteúdo que fale com essa faixa tende a ter maior taxa de conversão em membros e participação nos cultos.</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p>Março mostrou que o perfil tem capacidade de escalar: <strong>visualizações triplicaram, compartilhamentos dobraram, e o alcance externo cresceu</strong>. O próximo passo é converter esse alcance em presença real — reforçando CTAs para eventos em Woburn, publicando mais conteúdo de cultos ao vivo e criando pontes entre a audiência no Brasil e os visitantes locais em Massachusetts.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">BETEL CHURCH</div>
+  <p>Woburn, MA · Estados Unidos · Relatório Instagram · Março 2026</p>
+  <p style="margin-top: 6px;">Relatório confidencial · Uso interno · Comparativo com Fevereiro 2026</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.nav-bar a').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.querySelectorAll('.nav-bar a').forEach(x => x.classList.remove('active'));
+      a.classList.add('active');
+    });
+  });
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.bar-fill').forEach(bar => {
+          const w = bar.style.width;
+          bar.style.width = '0%';
+          setTimeout(() => { bar.style.transition = 'width 0.8s ease'; bar.style.width = w; }, 100);
+        });
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.card').forEach(c => observer.observe(c));
+</script>
+</body>
+</html>
